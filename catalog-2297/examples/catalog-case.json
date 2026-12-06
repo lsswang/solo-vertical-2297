@@ -1,0 +1,467 @@
+{
+  "schema_version": "2297.1",
+  "case_id": "CAT-COLLATION-2297",
+  "title": "两地方志社陶器拓片联合校勘、公开编目与引用时效案",
+  "source_exercise": "Vertical pilot 2297",
+  "timeline": {
+    "scenario_now": "2026-12-06T21:00:00+08:00",
+    "scholar_requested_at": "2026-12-07T08:40:00+08:00",
+    "scholar_deadline": "2026-12-07T09:00:00+08:00",
+    "morning_check": "2026-12-07T08:45:00+08:00",
+    "access_change_at": "2026-12-07T10:00:00+08:00",
+    "inner_received_at": "2026-12-07T20:15:00+08:00",
+    "joint_published_at": "2026-12-07T21:00:00+08:00",
+    "comparison_registered_at": "2026-12-07T21:05:00+08:00",
+    "supplement_linked_at": "2026-12-07T21:10:00+08:00"
+  },
+  "catalog_authority": {
+    "library_id": "PUB-CATALOG-2297",
+    "name": "公开馆统一编目部",
+    "holds_exclusive_fields": [
+      "exhibition_signature_char_count",
+      "access_level",
+      "common_entry_number"
+    ],
+    "exhibition_signature_text": "两社陶器拓片联合校勘展",
+    "exhibition_signature_char_count": 11,
+    "access_levels": [
+      "public",
+      "research_reading",
+      "closed"
+    ],
+    "default_access_level": "public"
+  },
+  "comparison_library": {
+    "library_id": "CMP-LIB-2297",
+    "name": "对照馆",
+    "acceptance_rule": "Only whole images in the single joint volume carrying the same-volume two-society common witness number are registered as one joint collation work."
+  },
+  "volume": {
+    "volume_id": "VOL-2297-JOINT-01",
+    "label": "联合书目给本批出版保留的唯一可用卷号",
+    "usable": true,
+    "common_entry_number": "COMMON-2297-JOINT-01",
+    "morning_status": "reserved_not_published",
+    "future_status": "published_after_complete_receipt"
+  },
+  "societies": [
+    {
+      "society_id": "SOC-A",
+      "name": "甲地方志社",
+      "customer": "甲"
+    },
+    {
+      "society_id": "SOC-B",
+      "name": "乙地方志社",
+      "customer": "乙"
+    }
+  ],
+  "chain": [
+    {
+      "seq": 0,
+      "kind": "society_layer_registration",
+      "subject_id": "REG-A-OUTER-LAYER",
+      "payload": {
+        "society_id": "SOC-A",
+        "layer_id": "L-A-OUTER",
+        "region_id": "R-A-OUTER",
+        "image_id": "IMG-A-OUTLINE",
+        "proposed_public": true,
+        "layer_summary": {
+          "name": "甲社陶器外圈",
+          "shape": "circle",
+          "feature": "reliable_outer_contour"
+        }
+      },
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "28d00dbfe2b2dcd30136a6beb52da360795540ed0e2ae0676ec91f286dc4ed07"
+    },
+    {
+      "seq": 1,
+      "kind": "regional_revision",
+      "subject_id": "REV-A-INNER-R2",
+      "payload": {
+        "society_id": "SOC-A",
+        "layer_id": "L-A-INNER",
+        "region_id": "R-A-INNER",
+        "image_id": "IMG-JOINT-INNER",
+        "revision_id": "REV-A-INNER-R2",
+        "change": "团云内纹 -> 回字内纹",
+        "status": "approved_on_chain_awaiting_actual_original",
+        "rework_scope": "inner_pattern_block_only"
+      },
+      "prev_hash": "28d00dbfe2b2dcd30136a6beb52da360795540ed0e2ae0676ec91f286dc4ed07",
+      "hash": "61c43e52c5b7c5c09643b71db597439ff1d894e2307375f1b1d9488a6e79e8b6"
+    },
+    {
+      "seq": 2,
+      "kind": "society_layer_registration",
+      "subject_id": "REG-B-COMPARE-LAYER",
+      "payload": {
+        "society_id": "SOC-B",
+        "layer_id": "L-B-COMPARE",
+        "region_id": "R-B-COMPARE",
+        "image_id": "IMG-B-COMPARISON",
+        "proposed_public": true,
+        "layer_summary": {
+          "name": "乙社对照件",
+          "shape": "grid_and_circle",
+          "feature": "comparison_witness"
+        }
+      },
+      "prev_hash": "61c43e52c5b7c5c09643b71db597439ff1d894e2307375f1b1d9488a6e79e8b6",
+      "hash": "78dabc0a45e0237f0a634112631b0d63596c82358d62be84aae51dccb4528888"
+    },
+    {
+      "seq": 3,
+      "kind": "regional_revision",
+      "subject_id": "REV-B-GRID-R1",
+      "payload": {
+        "society_id": "SOC-B",
+        "layer_id": "L-B-COMPARE",
+        "region_id": "R-B-GRID",
+        "revision_id": "REV-B-GRID-R1",
+        "change": "对照格线校订",
+        "status": "registered"
+      },
+      "prev_hash": "78dabc0a45e0237f0a634112631b0d63596c82358d62be84aae51dccb4528888",
+      "hash": "cb09c9c56514c4bf16f138cd2915717022165f9ef2b7a2669866b02f2cc1f7cb"
+    },
+    {
+      "seq": 4,
+      "kind": "image_receipt",
+      "subject_id": "IMG-A-INSCRIPTION",
+      "payload": {
+        "image_id": "IMG-A-INSCRIPTION",
+        "original_sha256": "26c57f927f7df6d1dd3ee748fe969c6656191ce55664a558d9b49bd8d6717fdd",
+        "received_at": "2026-12-01T10:00:00+08:00"
+      },
+      "prev_hash": "cb09c9c56514c4bf16f138cd2915717022165f9ef2b7a2669866b02f2cc1f7cb",
+      "hash": "ed7649a26689047af5f5569f5f6ed611d1daae5ea411dddb22ebf881bba6e6b5"
+    },
+    {
+      "seq": 5,
+      "kind": "image_receipt",
+      "subject_id": "IMG-B-COMPARISON",
+      "payload": {
+        "image_id": "IMG-B-COMPARISON",
+        "original_sha256": "f2478f66e32aaa97718bad9cf4c79b9a1928792ca9acc290f606de0a79cf97a0",
+        "received_at": "2026-12-06T18:10:00+08:00"
+      },
+      "prev_hash": "ed7649a26689047af5f5569f5f6ed611d1daae5ea411dddb22ebf881bba6e6b5",
+      "hash": "226ca97db2b45415aee4c3c5e20f1ee8e3edc8a40078a28bbc37db7af04963a3"
+    },
+    {
+      "seq": 6,
+      "kind": "image_receipt",
+      "subject_id": "IMG-A-OUTLINE",
+      "payload": {
+        "image_id": "IMG-A-OUTLINE",
+        "original_sha256": "c1e9e1a840529374a758d0d380fe6153ca3566a6110ee89a0fc84e48cabe8f16",
+        "received_at": "2026-12-06T19:30:00+08:00"
+      },
+      "prev_hash": "226ca97db2b45415aee4c3c5e20f1ee8e3edc8a40078a28bbc37db7af04963a3",
+      "hash": "09cd5eb8f5800491f418fdc4ac7134cf296ff175bc7b0f354a29d4b7496608b4"
+    },
+    {
+      "seq": 7,
+      "kind": "image_receipt",
+      "subject_id": "IMG-A-LOCAL-ALIAS",
+      "payload": {
+        "image_id": "IMG-A-LOCAL-ALIAS",
+        "original_sha256": "26e404522303c7dd12f24e12b10233ff7d1dbf3f0f43819324d7b727af95b6b2",
+        "received_at": "2026-12-06T20:00:00+08:00",
+        "note": "same SVG format local alias; not a complete original"
+      },
+      "prev_hash": "09cd5eb8f5800491f418fdc4ac7134cf296ff175bc7b0f354a29d4b7496608b4",
+      "hash": "74a5349a6a87070efba4914bed0f783fb340ddce8b5a9881bab4bbc9906d739b"
+    },
+    {
+      "seq": 8,
+      "kind": "catalog_publication",
+      "subject_id": "PUB-A-INSCRIPTION-PRIOR",
+      "payload": {
+        "publication_id": "PUB-A-INSCRIPTION-PRIOR",
+        "citation_no": "CITE-A-INSCRIPTION-2026-114",
+        "volume_id": "VOL-INDEP-A-01",
+        "published_at": "2026-12-02T10:00:00+08:00",
+        "scope": "independent_inscription_only"
+      },
+      "prev_hash": "74a5349a6a87070efba4914bed0f783fb340ddce8b5a9881bab4bbc9906d739b",
+      "hash": "f219847c549a05120c1a0f064e070eb2b3ce35c7b374a72d9f72a06842ddfed1"
+    },
+    {
+      "seq": 9,
+      "kind": "late_image_receipt_registered",
+      "subject_id": "IMG-JOINT-INNER",
+      "payload": {
+        "image_id": "IMG-JOINT-INNER",
+        "original_sha256": "a58a4bc0e7e57f5a1f278b0fb679dc6d15c039c6ca66fa1379110998e6968557",
+        "planned_received_at": "2026-12-07T20:15:00+08:00",
+        "note": "The jointly collatable inner pattern is not actually received by the scholar's morning deadline."
+      },
+      "prev_hash": "f219847c549a05120c1a0f064e070eb2b3ce35c7b374a72d9f72a06842ddfed1",
+      "hash": "d9806f80ae72b21a090b2324810954570e586cd0d5fd6855c502f7ee5a8d959a"
+    }
+  ],
+  "images": [
+    {
+      "image_id": "IMG-A-INSCRIPTION",
+      "name": "甲社独立款识原图",
+      "society_id": "SOC-A",
+      "region_id": "R-A-INSCRIPTION",
+      "kind": "independent_inscription",
+      "original_path": "catalog-originals/a-independent-inscription.svg",
+      "original_sha256": "26c57f927f7df6d1dd3ee748fe969c6656191ce55664a558d9b49bd8d6717fdd",
+      "received_at": "2026-12-01T10:00:00+08:00",
+      "witness_scope": "independent_inscription_only",
+      "independently_identifiable": true,
+      "complete_whole_image": false
+    },
+    {
+      "image_id": "IMG-B-COMPARISON",
+      "name": "乙社对照件实图",
+      "society_id": "SOC-B",
+      "region_id": "R-B-COMPARE",
+      "kind": "comparison_original",
+      "original_path": "catalog-originals/b-comparison.svg",
+      "original_sha256": "f2478f66e32aaa97718bad9cf4c79b9a1928792ca9acc290f606de0a79cf97a0",
+      "received_at": "2026-12-06T18:10:00+08:00",
+      "witness_scope": "soc_b_comparison_layers",
+      "independently_identifiable": true,
+      "complete_whole_image": true
+    },
+    {
+      "image_id": "IMG-A-OUTLINE",
+      "name": "甲社可靠外圈实图",
+      "society_id": "SOC-A",
+      "region_id": "R-A-OUTER",
+      "kind": "outer_contour_original",
+      "original_path": "catalog-originals/a-outer-contour.svg",
+      "original_sha256": "c1e9e1a840529374a758d0d380fe6153ca3566a6110ee89a0fc84e48cabe8f16",
+      "received_at": "2026-12-06T19:30:00+08:00",
+      "witness_scope": "outer_contour_only",
+      "independently_identifiable": true,
+      "complete_whole_image": false
+    },
+    {
+      "image_id": "IMG-A-LOCAL-ALIAS",
+      "name": "同名格式局部别名复制品",
+      "society_id": "SOC-A",
+      "region_id": "R-A-INNER-LOCAL",
+      "kind": "same_format_local_alias",
+      "original_path": "catalog-originals/a-local-alias-same-format.svg",
+      "original_sha256": "26e404522303c7dd12f24e12b10233ff7d1dbf3f0f43819324d7b727af95b6b2",
+      "received_at": "2026-12-06T20:00:00+08:00",
+      "witness_scope": "local_pattern_fragment_only",
+      "independently_identifiable": false,
+      "complete_whole_image": false,
+      "format": "image/svg+xml",
+      "same_format_as": "IMG-A-OUTLINE",
+      "format_identity_only": true
+    },
+    {
+      "image_id": "IMG-JOINT-INNER",
+      "name": "两社真正可合校的内纹实图",
+      "society_id": "SOC-A",
+      "region_id": "R-A-INNER",
+      "kind": "joint_collation_inner_pattern",
+      "original_path": "catalog-originals/joint-inner-pattern.svg",
+      "original_sha256": "a58a4bc0e7e57f5a1f278b0fb679dc6d15c039c6ca66fa1379110998e6968557",
+      "received_at": "2026-12-07T20:15:00+08:00",
+      "witness_scope": "inner_pattern_for_joint_collation",
+      "independently_identifiable": true,
+      "complete_whole_image": false,
+      "late_required_for_common": true
+    }
+  ],
+  "common_witnesses": [
+    {
+      "witness_id": "WIT-A-OUTER",
+      "society_id": "SOC-A",
+      "image_id": "IMG-A-OUTLINE",
+      "region_id": "R-A-OUTER"
+    },
+    {
+      "witness_id": "WIT-B-COMPARE",
+      "society_id": "SOC-B",
+      "image_id": "IMG-B-COMPARISON",
+      "region_id": "R-B-COMPARE"
+    },
+    {
+      "witness_id": "WIT-A-INNER",
+      "society_id": "SOC-A",
+      "image_id": "IMG-JOINT-INNER",
+      "region_id": "R-A-INNER"
+    }
+  ],
+  "replicas": [
+    {
+      "replica_id": "REP-A-OUTLINE-CONTOUR",
+      "source_image_id": "IMG-A-OUTLINE",
+      "name": "甲外圈可独立鉴定轮廓复制品",
+      "format": "image/svg+xml",
+      "independently_identifiable": true,
+      "format_similarity_only": false,
+      "local_only": false,
+      "complete_whole_claim": false,
+      "identity_basis": "source SHA-256 receipt plus independently recognizable outer contour"
+    },
+    {
+      "replica_id": "REP-A-LOCAL-ALIAS",
+      "source_image_id": "IMG-A-LOCAL-ALIAS",
+      "name": "同格式局部别名副本",
+      "format": "image/svg+xml",
+      "independently_identifiable": false,
+      "format_similarity_only": true,
+      "local_only": true,
+      "complete_whole_claim": true,
+      "identity_basis": "same SVG container/name pattern only; local region evidence"
+    }
+  ],
+  "prior_publications": [
+    {
+      "publication_id": "PUB-A-INSCRIPTION-PRIOR",
+      "entry_id": "ENTRY-A-INSCRIPTION-PRIOR",
+      "title": "甲社独立款识（此前已刊）",
+      "citation_no": "CITE-A-INSCRIPTION-2026-114",
+      "published_at": "2026-12-02T10:00:00+08:00",
+      "first_reader_id": "READER-PRIOR-001",
+      "first_reader_issued_at": "2026-12-03T09:00:00+08:00",
+      "volume_id": "VOL-INDEP-A-01",
+      "common_entry_number": null,
+      "entry_kind": "published_independent_inscription",
+      "society_ids": [
+        "SOC-A"
+      ],
+      "whole_image": false,
+      "access_level": "public",
+      "evidence_image_ids": [
+        "IMG-A-INSCRIPTION"
+      ],
+      "citable_scope": [
+        "甲社独立款识文字与署名",
+        "可作为已刊独立款识引用",
+        "不证明外圈以外的整图，也不是两社共同校勘编号"
+      ]
+    }
+  ],
+  "candidate_entries": [
+    {
+      "entry_id": "ENTRY-A-OUTLINE",
+      "publication_id": "PUB-A-OUTLINE-2297",
+      "title": "甲社陶器外圈（可独立鉴定轮廓的正式普通条目）",
+      "entry_kind": "ordinary_independent",
+      "claim": "formal_scoped_outer_contour",
+      "selected_replica_id": "REP-A-OUTLINE-CONTOUR",
+      "required_image_ids": [
+        "IMG-A-OUTLINE"
+      ],
+      "society_ids": [
+        "SOC-A"
+      ],
+      "volume_id": null,
+      "common_entry_number": null,
+      "citation_no": "CITE-2297-A-OUTLINE-001",
+      "access_level": "public",
+      "publish_at": "2026-12-06T21:10:00+08:00",
+      "citable_scope": [
+        "甲社可靠外圈的外轮廓形状、尺度关系和可独立鉴定特征",
+        "该条目的实收证据为 2026-12-06 19:30 实收且 SHA-256 绑定的外圈原图",
+        "不含明晚才实收的合校内纹；不得据此声称两社完整共同校勘"
+      ]
+    },
+    {
+      "entry_id": "ENTRY-B-COMPARISON",
+      "publication_id": "PUB-B-COMPARISON-2297",
+      "title": "乙社对照件普通编目条目",
+      "entry_kind": "ordinary_independent",
+      "claim": "complete_whole_receipt",
+      "required_image_ids": [
+        "IMG-B-COMPARISON"
+      ],
+      "society_ids": [
+        "SOC-B"
+      ],
+      "volume_id": null,
+      "common_entry_number": null,
+      "citation_no": "CITE-2297-B-COMPARE-001",
+      "access_level": "public",
+      "publish_at": "2026-12-06T21:15:00+08:00",
+      "citable_scope": [
+        "乙社已到对照件自身的格线、圆纹和对照层范围",
+        "可作为乙侧对照证据；不能替代甲侧未到内纹"
+      ]
+    },
+    {
+      "entry_id": "ENTRY-A-LOCAL-ALIAS-COMPLETE",
+      "title": "同格式局部别名声称完整实收（应阻断）",
+      "entry_kind": "ordinary_claim_complete",
+      "claim": "complete_whole_receipt",
+      "selected_replica_id": "REP-A-LOCAL-ALIAS",
+      "required_image_ids": [
+        "IMG-A-LOCAL-ALIAS"
+      ],
+      "society_ids": [
+        "SOC-A"
+      ],
+      "access_level": "public",
+      "citable_scope": [
+        "错误地声称完整陶片实收；预期不可刊发"
+      ]
+    },
+    {
+      "entry_id": "ENTRY-A-LOCAL-WITNESS",
+      "publication_id": "PUB-A-LOCAL-PARTIAL-2297",
+      "title": "甲社局部纹样见证（显式局部条目）",
+      "entry_kind": "partial_local_witness",
+      "claim": "partial_local_witness",
+      "selected_replica_id": "REP-A-LOCAL-ALIAS",
+      "required_image_ids": [
+        "IMG-A-LOCAL-ALIAS"
+      ],
+      "society_ids": [
+        "SOC-A"
+      ],
+      "access_level": "research_reading",
+      "citation_no": "CITE-2297-A-LOCAL-PARTIAL-001",
+      "publish_at": "2026-12-06T21:20:00+08:00",
+      "citable_scope": [
+        "仅可引用该别名文件所示局部纹样区域",
+        "明确标注为局部见证，不是完整原图或整图实收"
+      ]
+    },
+    {
+      "entry_id": "ENTRY-JOINT-COMMON",
+      "publication_id": "PUB-JOINT-COMMON-2297",
+      "title": "甲乙两社陶器拓片联合校勘整图",
+      "entry_kind": "joint_common_collation",
+      "claim": "joint_common_whole",
+      "required_image_ids": [
+        "IMG-A-OUTLINE",
+        "IMG-B-COMPARISON",
+        "IMG-JOINT-INNER"
+      ],
+      "society_ids": [
+        "SOC-A",
+        "SOC-B"
+      ],
+      "common_witness_refs": [
+        "WIT-A-OUTER",
+        "WIT-B-COMPARE",
+        "WIT-A-INNER"
+      ],
+      "whole_image_required": true,
+      "volume_id": "VOL-2297-JOINT-01",
+      "common_entry_number": "COMMON-2297-JOINT-01",
+      "citation_no": "CITE-2297-JOINT-001",
+      "access_level": "public",
+      "publish_at": "2026-12-07T21:00:00+08:00",
+      "citable_scope": [
+        "同一唯一卷号 VOL-2297-JOINT-01 内、共同编号 COMMON-2297-JOINT-01 下的完整整图",
+        "甲外圈、乙对照件与明晚实收内纹的两社合校范围",
+        "对照馆可据此登记一件共同校勘作品"
+      ]
+    }
+  ]
+}

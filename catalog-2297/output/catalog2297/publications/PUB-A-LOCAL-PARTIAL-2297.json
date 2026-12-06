@@ -1,0 +1,67 @@
+{
+  "publication_id": "PUB-A-LOCAL-PARTIAL-2297",
+  "entry_id": "ENTRY-A-LOCAL-WITNESS",
+  "title": "甲社局部纹样见证（显式局部条目）",
+  "citation_no": "CITE-2297-A-LOCAL-PARTIAL-001",
+  "published_at": "2026-12-06T21:20:00+08:00",
+  "volume_id": null,
+  "common_entry_number": null,
+  "entry_kind": "partial_local_witness",
+  "society_ids": [
+    "SOC-A"
+  ],
+  "whole_image": false,
+  "selected_replica_id": "REP-A-LOCAL-ALIAS",
+  "evidence_snapshot": [
+    {
+      "image_id": "IMG-A-LOCAL-ALIAS",
+      "name": "同名格式局部别名复制品",
+      "society_id": "SOC-A",
+      "region_id": "R-A-INNER-LOCAL",
+      "kind": "same_format_local_alias",
+      "original_path": "catalog-originals/a-local-alias-same-format.svg",
+      "original_sha256": "26e404522303c7dd12f24e12b10233ff7d1dbf3f0f43819324d7b727af95b6b2",
+      "received_at": "2026-12-06T20:00:00+08:00",
+      "witness_scope": "local_pattern_fragment_only",
+      "independently_identifiable": false,
+      "complete_whole_image": false,
+      "verified_file_sha256": "26e404522303c7dd12f24e12b10233ff7d1dbf3f0f43819324d7b727af95b6b2",
+      "file_verified": true
+    }
+  ],
+  "citable_scope": [
+    "仅可引用该别名文件所示局部纹样区域",
+    "明确标注为局部见证，不是完整原图或整图实收"
+  ],
+  "published_access_level": "research_reading",
+  "current_access_level": "research_reading",
+  "exhibition_signature_char_count": 11,
+  "catalog_authority_id": "PUB-CATALOG-2297",
+  "record_version": 1,
+  "immutable": true,
+  "revision_events": [
+    {
+      "event_id": "EVT-EVID-009",
+      "type": "EVIDENCE_RECEIPT_UPDATED",
+      "at": "2026-12-07T21:10:00+08:00",
+      "publication_id": "PUB-A-LOCAL-PARTIAL-2297",
+      "citation_no": "CITE-2297-A-LOCAL-PARTIAL-001",
+      "update": {
+        "kind": "later_full_inner_evidence_linked",
+        "related_image_id": "IMG-JOINT-INNER",
+        "effect": "局部别名仍只代表局部见证；后续实图进入共同整图，不把旧别名改写为完整实收。"
+      }
+    }
+  ],
+  "supplement_link_ids": [
+    "LINK-003"
+  ],
+  "chain_anchor_hash": "d9806f80ae72b21a090b2324810954570e586cd0d5fd6855c502f7ee5a8d959a",
+  "current_evidence_updates": [
+    {
+      "kind": "later_full_inner_evidence_linked",
+      "related_image_id": "IMG-JOINT-INNER",
+      "effect": "局部别名仍只代表局部见证；后续实图进入共同整图，不把旧别名改写为完整实收。"
+    }
+  ]
+}

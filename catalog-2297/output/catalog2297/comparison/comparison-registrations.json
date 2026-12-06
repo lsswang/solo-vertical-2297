@@ -1,0 +1,23 @@
+[
+  {
+    "registration_id": "CMP-REG-2297-COMMON-01",
+    "work_id": "CMP-WORK-2297-COMMON-01",
+    "library_id": "CMP-LIB-2297",
+    "status": "registered_as_exactly_one_joint_collation_work",
+    "registered_at": "2026-12-07T21:05:00+08:00",
+    "publication_id": "PUB-JOINT-COMMON-2297",
+    "citation_no": "CITE-2297-JOINT-001",
+    "volume_id": "VOL-2297-JOINT-01",
+    "common_entry_number": "COMMON-2297-JOINT-01",
+    "society_ids": [
+      "SOC-A",
+      "SOC-B"
+    ],
+    "evidence_image_ids": [
+      "IMG-A-OUTLINE",
+      "IMG-B-COMPARISON",
+      "IMG-JOINT-INNER"
+    ],
+    "comparison_scope": "同一卷内、同一共同条目编号下的整图两社共同校勘"
+  }
+]

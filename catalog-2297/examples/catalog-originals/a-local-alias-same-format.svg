@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" fill="#f7f1e3"/>
+  <path d="M42 42 H198 V198 H42 Z M74 74 H166 V166 H74 Z M102 102 H138 V138 H102 Z"
+        fill="none" stroke="#333333" stroke-width="10" stroke-linejoin="miter"/>
+  <text x="120" y="224" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#333333">同格式局部别名</text>
+</svg>

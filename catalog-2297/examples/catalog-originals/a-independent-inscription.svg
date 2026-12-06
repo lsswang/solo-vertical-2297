@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240">
+  <rect width="480" height="240" fill="#f7f1e3"/>
+  <rect x="28" y="28" width="424" height="184" rx="10" fill="none" stroke="#5a4630" stroke-width="6"/>
+  <text x="240" y="105" text-anchor="middle" font-family="serif" font-size="48" fill="#2b2b2b">甲社藏陶</text>
+  <text x="240" y="160" text-anchor="middle" font-family="serif" font-size="24" fill="#5a4630">独立款识·此前已刊</text>
+</svg>

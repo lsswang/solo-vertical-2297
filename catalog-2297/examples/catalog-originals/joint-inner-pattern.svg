@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <rect width="480" height="480" fill="#f7f1e3"/>
+  <rect x="88" y="88" width="304" height="304" fill="none" stroke="#2b2b2b" stroke-width="12"/>
+  <path d="M128 128 H352 V352 H128 Z M168 168 H312 V312 H168 Z M208 208 H272 V272 H208 Z"
+        fill="none" stroke="#8a6a3b" stroke-width="12" stroke-linejoin="miter"/>
+  <path d="M88 240 H128 M352 240 H392 M240 88 V128 M240 352 V392"
+        stroke="#2f4858" stroke-width="8" stroke-linecap="round"/>
+  <text x="240" y="438" text-anchor="middle" font-family="serif" font-size="28" fill="#2b2b2b">两社合校·内纹</text>
+</svg>

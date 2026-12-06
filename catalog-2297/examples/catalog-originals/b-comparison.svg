@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <rect width="480" height="480" fill="#f7f1e3"/>
+  <rect x="78" y="70" width="324" height="324" fill="none" stroke="#2f4858" stroke-width="12"/>
+  <path d="M120 232 H360 M240 112 V352" fill="none" stroke="#2f4858" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="240" cy="232" r="72" fill="none" stroke="#b08968" stroke-width="10"/>
+  <circle cx="240" cy="232" r="28" fill="#b08968"/>
+  <text x="240" y="438" text-anchor="middle" font-family="serif" font-size="28" fill="#2f4858">乙社·对照件</text>
+</svg>

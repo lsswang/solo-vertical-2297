@@ -1,0 +1,47 @@
+[
+  {
+    "link_id": "LINK-001",
+    "relation": "later_published_supplement_provenance",
+    "source_publication_id": "PUB-A-INSCRIPTION-PRIOR",
+    "source_citation_no": "CITE-A-INSCRIPTION-2026-114",
+    "source_volume_id": "VOL-INDEP-A-01",
+    "source_common_entry_number": null,
+    "target_publication_id": "PUB-JOINT-COMMON-2297",
+    "target_citation_no": "CITE-2297-JOINT-001",
+    "target_volume_id": "VOL-2297-JOINT-01",
+    "target_common_entry_number": "COMMON-2297-JOINT-01",
+    "linked_at": "2026-12-07T21:10:00+08:00",
+    "provenance": "模拟链补链：独立款识出处关联到明晚实收内纹后发布的整图共同条目；仅保存出处。",
+    "effect": "provenance_and_supplement_link_only; no citation or common-number rewrite"
+  },
+  {
+    "link_id": "LINK-002",
+    "relation": "later_published_supplement_provenance",
+    "source_publication_id": "PUB-A-OUTLINE-2297",
+    "source_citation_no": "CITE-2297-A-OUTLINE-001",
+    "source_volume_id": null,
+    "source_common_entry_number": null,
+    "target_publication_id": "PUB-JOINT-COMMON-2297",
+    "target_citation_no": "CITE-2297-JOINT-001",
+    "target_volume_id": "VOL-2297-JOINT-01",
+    "target_common_entry_number": "COMMON-2297-JOINT-01",
+    "linked_at": "2026-12-07T21:10:00+08:00",
+    "provenance": "外圈正式条目与后续整图共同条目建立补链；原外圈引文号和范围不变。",
+    "effect": "provenance_and_supplement_link_only; no citation or common-number rewrite"
+  },
+  {
+    "link_id": "LINK-003",
+    "relation": "later_published_supplement_provenance",
+    "source_publication_id": "PUB-A-LOCAL-PARTIAL-2297",
+    "source_citation_no": "CITE-2297-A-LOCAL-PARTIAL-001",
+    "source_volume_id": null,
+    "source_common_entry_number": null,
+    "target_publication_id": "PUB-JOINT-COMMON-2297",
+    "target_citation_no": "CITE-2297-JOINT-001",
+    "target_volume_id": "VOL-2297-JOINT-01",
+    "target_common_entry_number": "COMMON-2297-JOINT-01",
+    "linked_at": "2026-12-07T21:10:00+08:00",
+    "provenance": "显式局部见证条目补链到明晚完整内纹所在的共同整图；局部范围标注保留。",
+    "effect": "provenance_and_supplement_link_only; no citation or common-number rewrite"
+  }
+]

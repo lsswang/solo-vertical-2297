@@ -1,0 +1,45 @@
+{
+  "publication_id": "PUB-B-COMPARISON-2297",
+  "entry_id": "ENTRY-B-COMPARISON",
+  "title": "乙社对照件普通编目条目",
+  "citation_no": "CITE-2297-B-COMPARE-001",
+  "published_at": "2026-12-06T21:15:00+08:00",
+  "volume_id": null,
+  "common_entry_number": null,
+  "entry_kind": "ordinary_independent",
+  "society_ids": [
+    "SOC-B"
+  ],
+  "whole_image": false,
+  "selected_replica_id": null,
+  "evidence_snapshot": [
+    {
+      "image_id": "IMG-B-COMPARISON",
+      "name": "乙社对照件实图",
+      "society_id": "SOC-B",
+      "region_id": "R-B-COMPARE",
+      "kind": "comparison_original",
+      "original_path": "catalog-originals/b-comparison.svg",
+      "original_sha256": "f2478f66e32aaa97718bad9cf4c79b9a1928792ca9acc290f606de0a79cf97a0",
+      "received_at": "2026-12-06T18:10:00+08:00",
+      "witness_scope": "soc_b_comparison_layers",
+      "independently_identifiable": true,
+      "complete_whole_image": true,
+      "verified_file_sha256": "f2478f66e32aaa97718bad9cf4c79b9a1928792ca9acc290f606de0a79cf97a0",
+      "file_verified": true
+    }
+  ],
+  "citable_scope": [
+    "乙社已到对照件自身的格线、圆纹和对照层范围",
+    "可作为乙侧对照证据；不能替代甲侧未到内纹"
+  ],
+  "published_access_level": "public",
+  "current_access_level": "public",
+  "exhibition_signature_char_count": 11,
+  "catalog_authority_id": "PUB-CATALOG-2297",
+  "record_version": 1,
+  "immutable": true,
+  "revision_events": [],
+  "supplement_link_ids": [],
+  "chain_anchor_hash": "d9806f80ae72b21a090b2324810954570e586cd0d5fd6855c502f7ee5a8d959a"
+}

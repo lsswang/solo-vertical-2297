@@ -1,0 +1,27 @@
+test_access_change_does_not_rewrite_issued_citation (test_catalog2297.CatalogCollation2297Tests.test_access_change_does_not_rewrite_issued_citation) ... ok
+test_chain_and_all_bound_originals_verify (test_catalog2297.CatalogCollation2297Tests.test_chain_and_all_bound_originals_verify) ... ok
+test_cli_verify_and_decide (test_catalog2297.CatalogCollation2297Tests.test_cli_verify_and_decide) ... ok
+test_common_joint_entry_blocked_morning_and_ready_after_inner_receipt (test_catalog2297.CatalogCollation2297Tests.test_common_joint_entry_blocked_morning_and_ready_after_inner_receipt) ... ok
+test_morning_scholar_has_citation_but_comparison_has_no_joint_work (test_catalog2297.CatalogCollation2297Tests.test_morning_scholar_has_citation_but_comparison_has_no_joint_work) ... ok
+test_old_independent_citation_cannot_retrofit_common_number (test_catalog2297.CatalogCollation2297Tests.test_old_independent_citation_cannot_retrofit_common_number) ... ok
+test_outer_contour_is_a_scoped_formal_entry_by_morning (test_catalog2297.CatalogCollation2297Tests.test_outer_contour_is_a_scoped_formal_entry_by_morning) ... ok
+test_report_artifacts_are_written (test_catalog2297.CatalogCollation2297Tests.test_report_artifacts_are_written) ... ok
+test_same_format_local_alias_is_not_complete_receipt (test_catalog2297.CatalogCollation2297Tests.test_same_format_local_alias_is_not_complete_receipt) ... ok
+test_chain_and_all_present_fingerprints_verify (test_clay_mold.ClayMoldExerciseTests.test_chain_and_all_present_fingerprints_verify) ... ok
+test_intake_sample_and_invalid_tool (test_clay_mold.ClayMoldExerciseTests.test_intake_sample_and_invalid_tool) ... ok
+test_legal_normal_order_aligns_notch_to_two_cell_flange (test_clay_mold.ClayMoldExerciseTests.test_legal_normal_order_aligns_notch_to_two_cell_flange) ... ok
+test_local_intake_http_entry (test_clay_mold.ClayMoldExerciseTests.test_local_intake_http_entry) ... [clay-mold-server] "GET / HTTP/1.1" 200 -
+[clay-mold-server] "POST /api/intake HTTP/1.1" 200 -
+ok
+test_material_desk_reports_usable_layers_and_remake_regions (test_clay_mold.ClayMoldExerciseTests.test_material_desk_reports_usable_layers_and_remake_regions) ... ok
+test_missing_independent_drawing_only_blocks_its_order (test_clay_mold.ClayMoldExerciseTests.test_missing_independent_drawing_only_blocks_its_order) ... ok
+test_modular_inset_revises_only_pattern_block_and_keeps_slot_free (test_clay_mold.ClayMoldExerciseTests.test_modular_inset_revises_only_pattern_block_and_keeps_slot_free) ... ok
+test_same_named_real_versions_are_different_builds (test_clay_mold.ClayMoldExerciseTests.test_same_named_real_versions_are_different_builds) ... ok
+test_stacked_whole_uses_only_slot_and_delivers_b (test_clay_mold.ClayMoldExerciseTests.test_stacked_whole_uses_only_slot_and_delivers_b) ... ok
+test_swapping_real_but_other_version_is_blocked_with_reasons (test_clay_mold.ClayMoldExerciseTests.test_swapping_real_but_other_version_is_blocked_with_reasons) ... ok
+test_thin_head_blocks_even_though_clay_is_ready (test_clay_mold.ClayMoldExerciseTests.test_thin_head_blocks_even_though_clay_is_ready) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.579s
+
+OK

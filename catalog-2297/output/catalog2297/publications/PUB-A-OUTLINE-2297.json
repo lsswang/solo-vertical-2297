@@ -1,0 +1,59 @@
+{
+  "publication_id": "PUB-A-OUTLINE-2297",
+  "entry_id": "ENTRY-A-OUTLINE",
+  "title": "甲社陶器外圈（可独立鉴定轮廓的正式普通条目）",
+  "citation_no": "CITE-2297-A-OUTLINE-001",
+  "published_at": "2026-12-06T21:10:00+08:00",
+  "volume_id": null,
+  "common_entry_number": null,
+  "entry_kind": "ordinary_independent",
+  "society_ids": [
+    "SOC-A"
+  ],
+  "whole_image": false,
+  "selected_replica_id": "REP-A-OUTLINE-CONTOUR",
+  "evidence_snapshot": [
+    {
+      "image_id": "IMG-A-OUTLINE",
+      "name": "甲社可靠外圈实图",
+      "society_id": "SOC-A",
+      "region_id": "R-A-OUTER",
+      "kind": "outer_contour_original",
+      "original_path": "catalog-originals/a-outer-contour.svg",
+      "original_sha256": "c1e9e1a840529374a758d0d380fe6153ca3566a6110ee89a0fc84e48cabe8f16",
+      "received_at": "2026-12-06T19:30:00+08:00",
+      "witness_scope": "outer_contour_only",
+      "independently_identifiable": true,
+      "complete_whole_image": false,
+      "verified_file_sha256": "c1e9e1a840529374a758d0d380fe6153ca3566a6110ee89a0fc84e48cabe8f16",
+      "file_verified": true
+    }
+  ],
+  "citable_scope": [
+    "甲社可靠外圈的外轮廓形状、尺度关系和可独立鉴定特征",
+    "该条目的实收证据为 2026-12-06 19:30 实收且 SHA-256 绑定的外圈原图",
+    "不含明晚才实收的合校内纹；不得据此声称两社完整共同校勘"
+  ],
+  "published_access_level": "public",
+  "current_access_level": "research_reading",
+  "exhibition_signature_char_count": 11,
+  "catalog_authority_id": "PUB-CATALOG-2297",
+  "record_version": 1,
+  "immutable": true,
+  "revision_events": [
+    {
+      "event_id": "EVT-ACCESS-004",
+      "type": "ACCESS_LEVEL_CHANGED",
+      "at": "2026-12-07T10:00:00+08:00",
+      "publication_id": "PUB-A-OUTLINE-2297",
+      "citation_no": "CITE-2297-A-OUTLINE-001",
+      "old_access_level": "public",
+      "new_access_level": "research_reading",
+      "reason": "编目馆调整同一公开页查阅级别；只改变当前可检索/调阅部分，不改已发引文号。"
+    }
+  ],
+  "supplement_link_ids": [
+    "LINK-002"
+  ],
+  "chain_anchor_hash": "d9806f80ae72b21a090b2324810954570e586cd0d5fd6855c502f7ee5a8d959a"
+}

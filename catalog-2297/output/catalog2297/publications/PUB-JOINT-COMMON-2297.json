@@ -1,0 +1,81 @@
+{
+  "publication_id": "PUB-JOINT-COMMON-2297",
+  "entry_id": "ENTRY-JOINT-COMMON",
+  "title": "甲乙两社陶器拓片联合校勘整图",
+  "citation_no": "CITE-2297-JOINT-001",
+  "published_at": "2026-12-07T21:00:00+08:00",
+  "volume_id": "VOL-2297-JOINT-01",
+  "common_entry_number": "COMMON-2297-JOINT-01",
+  "entry_kind": "joint_common_collation",
+  "society_ids": [
+    "SOC-A",
+    "SOC-B"
+  ],
+  "whole_image": true,
+  "selected_replica_id": null,
+  "evidence_snapshot": [
+    {
+      "image_id": "IMG-A-OUTLINE",
+      "name": "甲社可靠外圈实图",
+      "society_id": "SOC-A",
+      "region_id": "R-A-OUTER",
+      "kind": "outer_contour_original",
+      "original_path": "catalog-originals/a-outer-contour.svg",
+      "original_sha256": "c1e9e1a840529374a758d0d380fe6153ca3566a6110ee89a0fc84e48cabe8f16",
+      "received_at": "2026-12-06T19:30:00+08:00",
+      "witness_scope": "outer_contour_only",
+      "independently_identifiable": true,
+      "complete_whole_image": false,
+      "verified_file_sha256": "c1e9e1a840529374a758d0d380fe6153ca3566a6110ee89a0fc84e48cabe8f16",
+      "file_verified": true
+    },
+    {
+      "image_id": "IMG-B-COMPARISON",
+      "name": "乙社对照件实图",
+      "society_id": "SOC-B",
+      "region_id": "R-B-COMPARE",
+      "kind": "comparison_original",
+      "original_path": "catalog-originals/b-comparison.svg",
+      "original_sha256": "f2478f66e32aaa97718bad9cf4c79b9a1928792ca9acc290f606de0a79cf97a0",
+      "received_at": "2026-12-06T18:10:00+08:00",
+      "witness_scope": "soc_b_comparison_layers",
+      "independently_identifiable": true,
+      "complete_whole_image": true,
+      "verified_file_sha256": "f2478f66e32aaa97718bad9cf4c79b9a1928792ca9acc290f606de0a79cf97a0",
+      "file_verified": true
+    },
+    {
+      "image_id": "IMG-JOINT-INNER",
+      "name": "两社真正可合校的内纹实图",
+      "society_id": "SOC-A",
+      "region_id": "R-A-INNER",
+      "kind": "joint_collation_inner_pattern",
+      "original_path": "catalog-originals/joint-inner-pattern.svg",
+      "original_sha256": "a58a4bc0e7e57f5a1f278b0fb679dc6d15c039c6ca66fa1379110998e6968557",
+      "received_at": "2026-12-07T20:15:00+08:00",
+      "witness_scope": "inner_pattern_for_joint_collation",
+      "independently_identifiable": true,
+      "complete_whole_image": false,
+      "verified_file_sha256": "a58a4bc0e7e57f5a1f278b0fb679dc6d15c039c6ca66fa1379110998e6968557",
+      "file_verified": true
+    }
+  ],
+  "citable_scope": [
+    "同一唯一卷号 VOL-2297-JOINT-01 内、共同编号 COMMON-2297-JOINT-01 下的完整整图",
+    "甲外圈、乙对照件与明晚实收内纹的两社合校范围",
+    "对照馆可据此登记一件共同校勘作品"
+  ],
+  "published_access_level": "public",
+  "current_access_level": "public",
+  "exhibition_signature_char_count": 11,
+  "catalog_authority_id": "PUB-CATALOG-2297",
+  "record_version": 1,
+  "immutable": true,
+  "revision_events": [],
+  "supplement_link_ids": [
+    "LINK-001",
+    "LINK-002",
+    "LINK-003"
+  ],
+  "chain_anchor_hash": "d9806f80ae72b21a090b2324810954570e586cd0d5fd6855c502f7ee5a8d959a"
+}

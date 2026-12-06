@@ -1,0 +1,12 @@
+# baseline_checks/layers.py @ /workspace
+Missing independent drawing stays blocked without blocking the complete ordinary order.
+rc=0
+
+# baseline_checks/catalog_decision.py @ worktree
+2297 decision OK:
+  morning scholar citation: CITE-2297-A-OUTLINE-001
+  morning comparison joint registration: False
+  local alias complete claim blocked: ['LOCAL_ALIAS_FORMAT_SIMILARITY_NOT_COMPLETE_RECEIPT', 'EVIDENCE_SCOPE_DOES_NOT_SUPPORT_COMPLETE_WHOLE']
+  next-night common volume/work: VOL-2297-JOINT-01 CMP-WORK-2297-COMMON-01
+  old independent citation not rewritten: SUPPLEMENT_CANNOT_REENTER_COMMON_NUMBER
+rc=0

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <rect width="480" height="480" fill="#f7f1e3"/>
+  <circle cx="240" cy="232" r="176" fill="none" stroke="#2b2b2b" stroke-width="14"/>
+  <circle cx="240" cy="232" r="150" fill="none" stroke="#8a6a3b" stroke-width="3" stroke-dasharray="18 10"/>
+  <path d="M118 232 A122 122 0 0 1 362 232" fill="none" stroke="#2b2b2b" stroke-width="5" stroke-linecap="round"/>
+  <text x="240" y="438" text-anchor="middle" font-family="serif" font-size="28" fill="#2b2b2b">甲社·可靠外圈</text>
+</svg>

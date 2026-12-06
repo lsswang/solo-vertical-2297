@@ -1,0 +1,40 @@
+{
+  "publication_id": "PUB-A-INSCRIPTION-PRIOR",
+  "entry_id": "ENTRY-A-INSCRIPTION-PRIOR",
+  "title": "甲社独立款识（此前已刊）",
+  "citation_no": "CITE-A-INSCRIPTION-2026-114",
+  "published_at": "2026-12-02T10:00:00+08:00",
+  "volume_id": "VOL-INDEP-A-01",
+  "common_entry_number": null,
+  "entry_kind": "published_independent_inscription",
+  "society_ids": [
+    "SOC-A"
+  ],
+  "whole_image": false,
+  "evidence_snapshot": [
+    {
+      "image_id": "IMG-A-INSCRIPTION",
+      "name": "甲社独立款识原图",
+      "society_id": "SOC-A",
+      "original_sha256": "26c57f927f7df6d1dd3ee748fe969c6656191ce55664a558d9b49bd8d6717fdd",
+      "received_at": "2026-12-01T10:00:00+08:00",
+      "witness_scope": "independent_inscription_only",
+      "file_verified": true
+    }
+  ],
+  "citable_scope": [
+    "甲社独立款识文字与署名",
+    "可作为已刊独立款识引用",
+    "不证明外圈以外的整图，也不是两社共同校勘编号"
+  ],
+  "published_access_level": "public",
+  "current_access_level": "public",
+  "exhibition_signature_char_count": 11,
+  "catalog_authority_id": "PUB-CATALOG-2297",
+  "record_version": 1,
+  "immutable": true,
+  "revision_events": [],
+  "supplement_link_ids": [
+    "LINK-001"
+  ]
+}
